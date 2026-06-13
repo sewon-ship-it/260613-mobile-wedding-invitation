@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김민수 & 박지현의 모바일 청첩장</title>
+  <meta name="description" content="김민수와 박지현의 결혼식에 소중한 분들을 초대합니다.">
+  <meta property="og:title" content="김민수 & 박지현 결혼식에 초대합니다">
+  <meta property="og:description" content="2026년 10월 10일 토요일 오후 1시, 서울 아펠가모 반포">
+  <meta property="og:image" content="assets/cover.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- App Wrapper for Mobile Sizing -->
+  <div class="app-container">
+
+    <!-- Audio Player (Background Music) -->
+    <audio id="bg-music" loop preload="auto">
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <button class="music-toggle" id="btn-music" aria-label="배경음악 켜기/끄기">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+      </svg>
+    </button>
+
+    <!-- 1. Hero / Cover Section -->
+    <section class="hero-section">
+      <canvas id="petal-canvas"></canvas>
+      
+      <div class="hero-header fade-in">
+        <div class="hero-date">2026. 10. 10</div>
+        <h1 class="hero-names">김민수 <span>/</span> 박지현</h1>
+        <div class="hero-desc">저희 두 사람, 부부의 연을 맺는 날에 초대합니다.</div>
+      </div>
+
+      <div class="hero-image-wrapper fade-in">
+        <img src="assets/cover.png" alt="신랑 신부 웨딩 일러스트">
+      </div>
+
+      <div class="hero-footer fade-in">
+        <div class="hero-venue">서울 아펠가모 반포, 4층 단독홀</div>
+        <div class="scroll-indicator">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Greeting Section -->
+    <section class="greeting-section fade-in">
+      <h2>인 사 말</h2>
+      <div class="subtitle">Invitation</div>
+      
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      </div>
+
+      <div class="greeting-text">
+        곁에 있을 때 가장 나다운 모습이 되게 하는 사람,<br>
+        서로의 다름을 채워주는 고마운 사람을 만났습니다.<br>
+        <br>
+        서로 마주 보며 나눈 소중한 약속들을<br>
+        평생토록 예쁘게 지켜가겠습니다.<br>
+        <br>
+        저희의 뜻깊은 첫걸음의 자리에<br>
+        함께하시어 축복해 주시면 감사하겠습니다.
+      </div>
+
+      <!-- Parents Contact List -->
+      <div class="family-relations">
+        <div class="relation-row">
+          <div class="parent-names">김영희 <span>·</span> 이철수</div>
+          <div class="relation-type">장남</div>
+          <div class="child-name">민수</div>
+        </div>
+        <div class="relation-row">
+          <div class="parent-names">박상우 <span>·</span> 최미경</div>
+          <div class="relation-type">차녀</div>
+          <div class="child-name">지현</div>
+        </div>
+      </div>
+
+      <div class="contact-container">
+        <a href="tel:010-1234-5678" class="btn-contact">
+          <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4.03C3.47 3 3 3.47 3 4.02 3 13.39 10.61 21 19.98 21c.54 0 1-.46 1-1.02V16.38c0-.56-.45-1-1-.99z"/></svg>
+          신랑 연락처
+        </a>
+        <a href="tel:010-8765-4321" class="btn-contact">
+          <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-2.2 2.2a15.045 15.045 0 0 1-6.59-6.59l2.2-2.21a.96.96 0 0 0 .25-1A11.36 11.36 0 0 1 8.5 4c0-.55-.45-1-1-1H4.03C3.47 3 3 3.47 3 4.02 3 13.39 10.61 21 19.98 21c.54 0 1-.46 1-1.02V16.38c0-.56-.45-1-1-.99z"/></svg>
+          신부 연락처
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Calendar & Countdown Section -->
+    <section class="calendar-section fade-in">
+      <h2>소 중 한 날</h2>
+      <div class="subtitle">Wedding Day</div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>
+      </div>
+
+      <p class="greeting-text" style="margin-bottom: 20px;">
+        2026년 10월 10일 토요일 오후 1시<br>
+        서울 아펠가모 반포 단독홀
+      </p>
+
+      <!-- Calendar Wrapper -->
+      <div class="calendar-wrapper">
+        <div class="calendar-header">OCTOBER 2026</div>
+        <div class="calendar-grid" id="wedding-calendar">
+          <!-- Calendar Days Label -->
+          <div class="calendar-day-label">일</div>
+          <div class="calendar-day-label">월</div>
+          <div class="calendar-day-label">화</div>
+          <div class="calendar-day-label">수</div>
+          <div class="calendar-day-label">목</div>
+          <div class="calendar-day-label">금</div>
+          <div class="calendar-day-label">토</div>
+          <!-- Days populated dynamically by JS, highlighting 10th October 2026 -->
+        </div>
+      </div>
+
+      <!-- D-day Countdown Clock -->
+      <div class="countdown-container">
+        <div class="countdown-box">
+          <span class="countdown-val" id="dday-days">00</span>
+          <span class="countdown-lbl">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="dday-hours">00</span>
+          <span class="countdown-lbl">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="dday-minutes">00</span>
+          <span class="countdown-lbl">Min</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="dday-seconds">00</span>
+          <span class="countdown-lbl">Sec</span>
+        </div>
+      </div>
+
+      <div class="countdown-summary" id="dday-message">
+        민수 & 지현의 예식이 <span>D-Day</span>입니다.
+      </div>
+    </section>
+
+    <!-- 4. Gallery Section -->
+    <section class="gallery-section fade-in">
+      <h2>갤 러 리</h2>
+      <div class="subtitle">Gallery</div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M22 16V4c0-1.1-.9-2-2-2H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2zm-11-4l2.03 2.71L16 11l4 5H8l3-4zM2 6v14c0 1.1.9 2 2 2h14v-2H4V6H2z"/></svg>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item large" data-index="0">
+          <img src="assets/cover.png" alt="신랑 신부 다정한 모습">
+        </div>
+        <div class="gallery-item" data-index="1">
+          <img src="assets/rings.png" alt="사랑의 결실, 웨딩 링">
+        </div>
+        <div class="gallery-item" data-index="2">
+          <img src="assets/venue.png" alt="웨딩 파티 테이블 연출">
+        </div>
+      </div>
+    </section>
+
+    <!-- Fullscreen Lightbox Modal -->
+    <div class="lightbox-modal" id="lightbox-modal">
+      <button class="lightbox-close" id="lightbox-close">&times;</button>
+      <div class="lightbox-content">
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&#10094;</button>
+        <div class="lightbox-image-container">
+          <img id="lightbox-image" src="" alt="확대 이미지">
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">&#10095;</button>
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <!-- 5. Directions / Map Section -->
+    <section class="map-section fade-in">
+      <h2>오 시 는 길</h2>
+      <div class="subtitle">Location</div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      </div>
+
+      <div class="venue-info">
+        <div class="venue-name">아펠가모 반포 LL층</div>
+        <div class="venue-address">서울특별시 서초구 반포대로 287 (반포동)</div>
+      </div>
+
+      <!-- Styled Map Container (Mapbox/Kakao Map aesthetics) -->
+      <div class="map-container">
+        <div class="map-placeholder">
+          <svg class="map-marker" viewBox="0 0 24 24">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          <div class="map-placeholder-title">아펠가모 반포</div>
+          <div class="map-placeholder-desc">반포동 효성빌딩 LL층</div>
+        </div>
+      </div>
+
+      <!-- Map Linking App Buttons -->
+      <div class="map-apps-container">
+        <a href="https://map.kakao.com/link/to/아펠가모 반포,37.5015,127.0048" target="_blank" rel="noopener" class="btn-map-app kakao">
+          카카오맵
+        </a>
+        <a href="https://map.naver.com/v5/search/아펠가모반포" target="_blank" rel="noopener" class="btn-map-app naver">
+          네이버지도
+        </a>
+        <a href="https://tmap.life/link/navigation?destinationName=아펠가모반포" target="_blank" rel="noopener" class="btn-map-app tmap">
+          티맵
+        </a>
+      </div>
+
+      <!-- Transportation Info -->
+      <div class="transport-details">
+        <div class="transport-item">
+          <div class="transport-type">
+            <svg viewBox="0 0 24 24"><path d="M12 2c-4.42 0-8 3.58-8 8v10c0 .55.45 1 1 1h14c.55 0 1-.45 1-1V10c0-4.42-3.58-8-8-8zm4.5 16H7.5v-3h9v3zm0-4.5h-9v-3h9v3zM12 4c2.48 0 4.5 2.02 4.5 4.5h-9C7.5 6.02 9.52 4 12 4z"/></svg>
+            지하철 안내
+          </div>
+          <div class="transport-desc">
+            <strong>3호선, 7호선, 9호선</strong> 고속터미널역 5번 출구 도보 5분<br>
+            (효성빌딩 지하 2층 연결통로 이용 가능)
+          </div>
+        </div>
+
+        <div class="transport-item">
+          <div class="transport-type">
+            <svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.85 7h10.29l1.04 3H5.81l1.04-3zM6 16c-.83 0-1.5-.67-1.5-1.5S5.17 13 6 13s1.5.67 1.5 1.5S6.83 16 6 16zm12 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg>
+            버스 안내
+          </div>
+          <div class="transport-desc">
+            <strong>고속터미널/신반포역 정류장 하차</strong><br>
+            간선: 143, 342, 360, 401, 462, 540, 640, 643<br>
+            지선: 3012, 4318, 5413, 6411
+          </div>
+        </div>
+
+        <div class="transport-item">
+          <div class="transport-type">
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 16h-2v-2h2v2zm0-4h-2V7h2v7z"/></svg>
+            주차 안내
+          </div>
+          <div class="transport-desc">
+            건물 내 지하 주차장 이용 가능<br>
+            (하객 2시간 무료 주차 등록 제공)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Accounts & Support Section -->
+    <section class="accounts-section fade-in">
+      <h2>마 음 전 하 실 곳</h2>
+      <div class="subtitle">Gratitude</div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M21.41 11.58l-9-9C12.05 2.22 11.55 2 11 2H4c-1.1 0-2 .9-2 2v7c0 .55.22 1.05.59 1.42l9 9c.36.36.86.58 1.41.58.55 0 1.05-.22 1.41-.59l7-7c.37-.36.59-.86.59-1.41 0-.55-.23-1.06-.59-1.42zM5.5 7C4.67 7 4 6.33 4 5.5S4.67 4 5.5 4 7 4.67 7 5.5 6.33 7 5.5 7z"/></svg>
+      </div>
+
+      <div class="account-desc">
+        참석이 어려워 직접 축하를 전하지 못하시는 분들을 위해<br>
+        계좌 정보를 안내해 드립니다. 너른 양해를 부탁드립니다.
+      </div>
+
+      <!-- Groom Accordion -->
+      <div class="accordion-wrapper">
+        <button class="accordion-header" id="acc-groom">
+          <span>신랑측 계좌번호 보기</span>
+          <svg class="accordion-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="account-row">
+            <div class="account-holder">
+              신랑 김민수
+            </div>
+            <div class="account-details-box">
+              <span class="account-number">국민은행 123456-78-901234</span>
+              <button class="btn-copy" data-account="국민은행 123456-78-901234">복사</button>
+            </div>
+          </div>
+          <div class="account-row">
+            <div class="account-holder">
+              아버지 이철수
+            </div>
+            <div class="account-details-box">
+              <span class="account-number">신한은행 987-654-321098</span>
+              <button class="btn-copy" data-account="신한은행 987-654-321098">복사</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bride Accordion -->
+      <div class="accordion-wrapper">
+        <button class="accordion-header" id="acc-bride">
+          <span>신부측 계좌번호 보기</span>
+          <svg class="accordion-icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="account-row">
+            <div class="account-holder">
+              신부 박지현
+            </div>
+            <div class="account-details-box">
+              <span class="account-number">우리은행 1002-123-456789</span>
+              <button class="btn-copy" data-account="우리은행 1002-123-456789">복사</button>
+            </div>
+          </div>
+          <div class="account-row">
+            <div class="account-holder">
+              아버지 박상우
+            </div>
+            <div class="account-details-box">
+              <span class="account-number">하나은행 321-654321-98765</span>
+              <button class="btn-copy" data-account="하나은행 321-654321-98765">복사</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Toast Notification for Account Copy -->
+    <div class="toast-msg" id="toast-message">계좌번호가 복사되었습니다.</div>
+
+    <!-- 7. Guestbook Section -->
+    <section class="guestbook-section fade-in">
+      <h2>방 명 록</h2>
+      <div class="subtitle">Guestbook</div>
+
+      <div class="section-divider">
+        <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+      </div>
+
+      <!-- Write Guestbook Form -->
+      <form class="guestbook-form" id="guestbook-form">
+        <div class="form-row-2col">
+          <div class="form-group">
+            <label for="post-name">이름</label>
+            <input type="text" id="post-name" placeholder="이름을 입력하세요" required>
+          </div>
+          <div class="form-group">
+            <label for="post-password">비밀번호</label>
+            <input type="password" id="post-password" placeholder="비밀번호(삭제용)" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="post-message">메시지</label>
+          <textarea id="post-message" placeholder="신랑 신부에게 축하의 메시지를 남겨주세요" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">방명록 작성하기</button>
+      </form>
+
+      <!-- Guestbook Posts Container -->
+      <div class="guestbook-list" id="guestbook-list">
+        <!-- Rendered by JS -->
+        <div class="no-posts">첫 번째 축하 메시지를 남겨주세요.</div>
+      </div>
+    </section>
+
+    <!-- Guestbook Delete Dialog Modal -->
+    <div class="delete-modal" id="delete-modal">
+      <div class="delete-modal-content">
+        <div class="delete-modal-title">방명록 삭제</div>
+        <div class="delete-modal-desc">작성 시 입력한 비밀번호를 입력해주세요.</div>
+        <div class="form-group" style="text-align: left;">
+          <input type="password" id="delete-password" placeholder="비밀번호 입력">
+        </div>
+        <div class="delete-modal-actions">
+          <button class="btn-modal confirm" id="btn-delete-confirm">삭제</button>
+          <button class="btn-modal cancel" id="btn-delete-cancel">취소</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8. Floating RSVP Button -->
+    <div class="rsvp-sticky-container">
+      <button class="btn-rsvp-open" id="btn-rsvp-open">참석 여부 전달하기 (RSVP)</button>
+    </div>
+
+    <!-- RSVP Entry Modal -->
+    <div class="rsvp-modal" id="rsvp-modal">
+      <div class="rsvp-modal-content">
+        <button class="rsvp-modal-close" id="btn-rsvp-close">&times;</button>
+        
+        <div id="rsvp-form-container">
+          <div class="rsvp-modal-title">참석 여부 전달</div>
+          <div class="rsvp-modal-desc">원활한 예식 준비를 위해 참석 여부를 알려주시면 감사하겠습니다.</div>
+
+          <form id="rsvp-form">
+            <div class="form-group">
+              <label>구분</label>
+              <div class="form-radio-group">
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-side" id="side-groom" value="신랑측" checked>
+                  <label for="side-groom">신랑측</label>
+                </div>
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-side" id="side-bride" value="신부측">
+                  <label for="side-bride">신부측</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-name">참석자 성함</label>
+              <input type="text" id="rsvp-name" placeholder="이름을 입력하세요" required>
+            </div>
+
+            <div class="form-group">
+              <label>참석 여부</label>
+              <div class="form-radio-group">
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-attend" id="attend-yes" value="참석" checked>
+                  <label for="attend-yes">참석</label>
+                </div>
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-attend" id="attend-no" value="미참석">
+                  <label for="attend-no">미참석</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group" id="rsvp-companion-group">
+              <label for="rsvp-companion">동반 인원 (본인 포함)</label>
+              <select id="rsvp-companion">
+                <option value="1">1명 (본인)</option>
+                <option value="2">2명</option>
+                <option value="3">3명</option>
+                <option value="4">4명</option>
+                <option value="5">5명 이상</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="rsvp-meal-group">
+              <label>식사 여부</label>
+              <div class="form-radio-group">
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-meal" id="meal-yes" value="식사함" checked>
+                  <label for="meal-yes">식사함</label>
+                </div>
+                <div class="radio-btn">
+                  <input type="radio" name="rsvp-meal" id="meal-no" value="식사안함">
+                  <label for="meal-no">식사안함</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-message">축하 및 요청 메시지</label>
+              <textarea id="rsvp-message" placeholder="신랑 신부에게 전달할 메시지"></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">참석 의사 전달하기</button>
+          </form>
+        </div>
+
+        <!-- RSVP Success screen -->
+        <div class="rsvp-success-message" id="rsvp-success-message">
+          <svg class="rsvp-success-icon" viewBox="0 0 24 24">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+          </svg>
+          <div class="rsvp-success-title">전송이 완료되었습니다</div>
+          <p class="greeting-text" style="margin-bottom: 24px; font-size: 0.85rem;">
+            전달해주신 참석 의사는 신랑 신부에게 안전하게 기록되었습니다.<br>소중한 마음에 감사드립니다.
+          </p>
+          <button class="btn-submit" id="btn-rsvp-success-close">닫기</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+      <div class="footer-names">Minsu & Jihyun</div>
+      <div class="footer-copyright">&copy; 2026 Minsu & Jihyun. All Rights Reserved.</div>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
